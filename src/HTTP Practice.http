@@ -1,0 +1,11 @@
+
+### POST
+POST https://jsonplaceholder.typicode.com/posts
+Content-Type: application/json
+
+{
+  "title": "Java Meetup",
+  "body": "Takim per zhvilluesit Java ne Tirane",
+  "userID": 1
+}
+###
